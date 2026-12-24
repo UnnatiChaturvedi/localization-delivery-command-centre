@@ -1,0 +1,31 @@
+project_id,title_synthetic,client_type,content_type,episodes,languages,start_date
+PRJ-001,Synthetic Title 01,Broadcaster,Unscripted,6,49,2026-10-26
+PRJ-002,Synthetic Title 02,Broadcaster,Series,8,51,2026-10-22
+PRJ-003,Synthetic Title 03,Global OTT,Kids,8,61,2026-09-09
+PRJ-004,Synthetic Title 04,Broadcaster,Documentary,1,54,2026-11-04
+PRJ-005,Synthetic Title 05,Broadcaster,Unscripted,1,59,2026-09-28
+PRJ-006,Synthetic Title 06,Broadcaster,Film,1,46,2026-09-24
+PRJ-007,Synthetic Title 07,Regional OTT,Series,10,47,2026-10-27
+PRJ-008,Synthetic Title 08,Regional OTT,Series,12,51,2026-10-09
+PRJ-009,Synthetic Title 09,Broadcaster,Unscripted,10,55,2026-09-18
+PRJ-010,Synthetic Title 10,Broadcaster,Series,10,45,2026-10-31
+PRJ-011,Synthetic Title 11,Regional OTT,Kids,6,51,2026-10-10
+PRJ-012,Synthetic Title 12,Broadcaster,Series,6,54,2026-10-18
+PRJ-013,Synthetic Title 13,Global OTT,Film,1,49,2026-09-26
+PRJ-014,Synthetic Title 14,Studio,Documentary,8,50,2026-10-10
+PRJ-015,Synthetic Title 15,Global OTT,Series,12,43,2026-10-03
+PRJ-016,Synthetic Title 16,Broadcaster,Documentary,8,62,2026-09-30
+PRJ-017,Synthetic Title 17,Global OTT,Documentary,10,50,2026-09-17
+PRJ-018,Synthetic Title 18,Regional OTT,Unscripted,6,51,2026-10-12
+PRJ-019,Synthetic Title 19,Global OTT,Documentary,12,45,2026-10-30
+PRJ-020,Synthetic Title 20,Studio,Kids,8,51,2026-10-17
+PRJ-021,Synthetic Title 21,Broadcaster,Film,1,59,2026-09-13
+PRJ-022,Synthetic Title 22,Global OTT,Series,8,62,2026-09-19
+PRJ-023,Synthetic Title 23,Broadcaster,Documentary,10,54,2026-10-16
+PRJ-024,Synthetic Title 24,Regional OTT,Kids,12,50,2026-10-28
+PRJ-025,Synthetic Title 25,Global OTT,Unscripted,10,47,2026-10-12
+PRJ-026,Synthetic Title 26,Regional OTT,Documentary,10,45,2026-09-29
+PRJ-027,Synthetic Title 27,Regional OTT,Unscripted,6,47,2026-11-07
+PRJ-028,Synthetic Title 28,Regional OTT,Series,1,46,2026-10-14
+PRJ-029,Synthetic Title 29,Broadcaster,Unscripted,12,44,2026-11-14
+PRJ-030,Synthetic Title 30,Studio,Documentary,1,54,2026-10-02
